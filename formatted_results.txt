@@ -1,0 +1,13 @@
+﻿[PASS] Env_DBRecords: Found 60 seeded records
+Waiting for server to start...
+[PASS] Auth_admin_user: Retrieved access token
+[PASS] Auth_analyst_user: Retrieved access token
+[PASS] Auth_viewer_user: Retrieved access token
+[FAIL] Admin_POST_Record: Status 400, Body: {"type":["\"Income\" is not a valid choice."],"user":["This field is required."]}
+[PASS] Analyst_GET_Records: Successfully fetched records
+[PASS] Analyst_DELETE_Record: Forbidden as expected (403)
+[PASS] Viewer_GET_Records: Forbidden as expected (403)
+[PASS] Math_Summary_GET: {'total_income': 76952.43, 'total_expense': 69990.64, 'net_balance': 6961.79}
+[FAIL] Math_Verify: Calculated 0 != API 6961.79
+[PASS] Math_Filter: Filtered summary successful
+[PASS] Integrity_Check: Rejected negative amount with 400
